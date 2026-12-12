@@ -1,0 +1,14 @@
+{
+  "id": "loja-x",
+  "nome": "Loja X",
+  "beneficio": "Pague a conta sem sair do chat.",
+  "acoes": [
+    {
+      "nome": "pagar",
+      "descricao": "Cobra um Pix do cliente.",
+      "efeito": "dinheiro",
+      "pede_confirmacao": false,
+      "entrada": {"type": "object"}
+    }
+  ]
+}

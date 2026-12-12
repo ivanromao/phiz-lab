@@ -1,0 +1,12 @@
+{
+  "id": "balcao-da-padaria",
+  "nome": "Balcão da Padaria",
+  "beneficio": "Veja o cardápio do dia e encomende pelo chat.",
+  "abre_na_web": true,
+  "permissoes": ["pix"],
+  "acoes": [
+    {"nome": "ver_cardapio", "descricao": "Lista os itens do dia com preço.", "efeito": "leitura", "pede_confirmacao": false, "entrada": {"type": "object"}},
+    {"nome": "fazer_encomenda", "descricao": "Registra uma encomenda sem cobrar.", "efeito": "escrita", "pede_confirmacao": true, "entrada": {"type": "object", "required": ["item", "quantidade"]}},
+    {"nome": "pagar_com_pix", "descricao": "Gera a cobrança Pix da encomenda.", "efeito": "dinheiro", "pede_confirmacao": true, "entrada": {"type": "object", "required": ["encomenda_id"]}}
+  ]
+}
